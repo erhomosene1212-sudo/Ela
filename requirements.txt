@@ -1,0 +1,27 @@
+anthropic>=0.20.0
+python-dotenv>=1.0.0
+rich>=13.7.0
+
+# --- OPTIONAL FEATURES (STRUCTURE ONLY) ---
+# Voice input/output
+# pyttsx3
+# SpeechRecognition
+# pyaudio
+
+# Web/API tools
+# fastapi
+# uvicorn
+# httpx
+# requests
+
+# AI/ML tools
+# langchain
+# openai
+# torch
+# transformers
+# chromadb
+
+# Database support
+# sqlalchemy
+# psycopg2-binary
+# redis
